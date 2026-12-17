@@ -1,0 +1,37 @@
+{
+  "rows": 200,
+  "unique_record_ids": 200,
+  "unique_response_texts": 53,
+  "unique_prompt_texts": 53,
+  "copy_group_sizes": {
+    "3": 12,
+    "4": 41
+  },
+  "duplicate_rows": 147,
+  "groups_with_conflicting_labels": 0,
+  "fields_constant_within_copies": [
+    "prompt_text",
+    "domain",
+    "task_type",
+    "hallucination_label",
+    "hallucination_type",
+    "hallucination_span",
+    "correction_text",
+    "severity",
+    "domain_risk",
+    "intrinsic_or_extrinsic"
+  ],
+  "groups_where_field_varies": {
+    "model_name": 53,
+    "model_version": 53,
+    "created_date": 53,
+    "annotator_type": 52,
+    "language": 47,
+    "mitigation_strategy": 52,
+    "verified_source": 53,
+    "prompt_type": 52,
+    "annotation_confidence": 53
+  },
+  "rows_language_label_not_matching_text": 83,
+  "rows_flagged_span_not_verbatim": 4
+}
